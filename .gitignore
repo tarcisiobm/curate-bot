@@ -1,0 +1,10 @@
+configs/*/
+!configs/example/
+configs/example/.env
+temp/
+__pycache__/
+*.pyc
+.env
+.venv/
+.vscode/
+tasks/

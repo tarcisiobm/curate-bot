@@ -1,0 +1,33 @@
+sources:
+  tumblr:
+    - example-blog.tumblr.com
+  reddit:
+    - EarthPorn
+
+filters:
+  min_width: 800
+  min_height: 600
+  max_aspect_ratio: 2.0
+  min_file_size_kb: 100
+  max_file_size_kb: 976
+  formats: [jpg, png]
+  aesthetic_score_min: 40
+  banned_keywords: [politics, gore]
+
+ai_model: siglip2
+# ai_model: moondream
+# ai_question: "Does this image have strong aesthetic appeal?"
+# hashtag_model: moondream
+
+platform: twitter
+# platform: bluesky
+
+post:
+  show_caption: true
+  show_hashtags: true
+  show_source: true
+  max_hashtags: 2
+  source_label: "source"
+  generate_hashtags: false
+
+schedule: "0 */2 * * *"

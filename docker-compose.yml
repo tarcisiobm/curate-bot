@@ -1,0 +1,13 @@
+services:
+  scheduler:
+    build: .
+    restart: unless-stopped
+    volumes:
+      - ./configs:/app/configs
+      - ./temp:/app/temp
+      - model-cache:/root/.cache/huggingface
+      - logs:/var/log/curatebot
+
+volumes:
+  model-cache:
+  logs:
